@@ -1,0 +1,11 @@
+# Estilos Arquitectónicos
+Desde el principio los arquitectos de software han mostrado cierta disciplina para configurar sus proyectos en respuesta a ciertas demandas, con el tiempo esta practica se le conoció como estilos arquitectónicos por su analogía con la arquitectura de edificios.
+Un estilo arquitectónico describe las características que definen el desarrollo de un sistema, delimitando ciertas decisiones y cualidades del mismo. Además poseen reglas de semántica para nombrar a los diferentes elementos del sistema, su configuración, y comunicación entre ellos, proporcionando así una guía para los desarrolladores y facilitando el futuro análisis del sistema.
+## Estilos basados en componentes
+Centran sus esfuerzos en descomponer el diseño en componentes funcionales/lógicos que representan interfaces bien definidas logrando una mayor abstracción que los estilos basados en objetos. 
+Los estilos arquitectónicos basados en componentes buscan generar componentes modulare, sustituibles e independientes, que faciliten la gestión y posterior reutilización
+## Estilos Orientados a servicios
+
+
+## Microservicios
+
